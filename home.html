@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SportiQ</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+      <nav>
+    <div class="navbar">
+      <div class="logo">
+        <img src="images/logo.png" alt="SportiQ Logo">
+      </div>
+    
+       <div class="nav-right">
+        <ul class="nav-links">
+          <li><a class="active" href="home.html">Home</a></li>
+          <li class="dropdown">
+  <a href="#">Shop</a>
+  <ul class="dropdown-menu">
+    <li><a href="swimming.html">Swimming</a></li>
+    <li><a href="running.html">Running</a></li>
+    <li><a href="cricket.html">Cricket</a></li>
+    <li><a href="tennis.html">Tennis</a></li>
+  </ul>
+</li>
+          <li><a href="about.html" >About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+     <button type="button" class="login-btn" onclick="login()">Login</button>
+       <a href="/user.html"   style="text-decoration: none;">
+  <i class="fas fa-user icon"></i>
+</a>
+
+<a href="/cart.html"   style="text-decoration: none;">
+        <i class="fas fa-shopping-cart icon"></i>
+</a>
+      </div>
+    </div>
+
+      </nav>  
+  </header>
+
+  <div class="hero-slider">
+    <!-- Slide 1 -->
+    <div class="slide active">
+      <div class="blurred-side">
+        <div class="blurred-image" style="background-image: url('https://media.istockphoto.com/id/1026766054/photo/abstract-top-view-of-female-tennis-player-after-serve.jpg?s=612x612&w=0&k=20&c=87mmI95ac2Ceim2lxDZRDB0egFnm4LoUhcAD03tzFxc=');"></div>
+        <div class="heading-overlay">
+          <h1>Wide Range of Sports <br> Equipments</h1>
+        </div>
+        <div class="button-overlay">
+          <button>Explore Now</button>
+        </div>
+      </div>
+      <div class="clear-side" style="background-image: url('images/herotennis.png');"></div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+      <div class="blurred-side">
+        <div class="blurred-image" style="background-image: url('https://images.unsplash.com/photo-1577471488278-16eec37ffcc2?fm=jpg&q=60&w=3000');"></div>
+        <div class="heading-overlay">
+          <h1>Welcome to SportiQ<br>Explore more!</h1>
+        </div>
+        <div class="button-overlay">
+          <button>Explore Now</button>
+        </div>
+      </div>
+      <div class="clear-side" style="background-image: url('https://miro.medium.com/v2/resize:fill:320:214/1*K4Ph_amPJnAFyaXxfiL0Mg.jpeg');"></div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+      <div class="blurred-side">
+        <div class="blurred-image" style="background-image: url('https://st4.depositphotos.com/15667042/23657/i/1600/depositphotos_236571634-stock-photo-young-lady-running-woman-runner.jpg');"></div>
+        <div class="heading-overlay">
+          <h1>New Collections By <br> Top Brands</h1>
+        </div>
+        <div class="button-overlay">
+          <button>Explore Now</button>
+        </div>
+      </div>
+      <div class="clear-side" style="background-image: url('https://images.squarespace-cdn.com/content/v1/5653a92ee4b036d0d6dbbdea/0abac7fe-548c-427e-9190-aa78b839c0db/Screenshot+2025-03-01+at+5.40.58%E2%80%AFPM.png');"></div>
+    </div>
+  </div>
+
+ <section class="why-choose-us">
+    <h2>Why Choose Us</h2>
+    <div class="content">
+      <div class="text-section">
+        <div class="item">
+          <h3>1. A Driendly team works for you</h3>
+          <p>Some teams bring a smile to your face,<br> while others are truly supportive.</p>
+        </div>
+        <div class="item">
+          <h3>2. Professional grade equipment</h3>
+          <p>Professionals grade equipment not only <br> meets expectations but also surpasses <br> them.</p>
+        </div>
+        <div class="item">
+          <h3>3. Time-tested product manufacturers</h3>
+          <p>Time-tested product trusted manufacturers <br> deliver reliable goods.</p>
+        </div>
+      </div>
+      <div class="image-section">
+        <img src="images/whychooseus.png" alt="Sports Equipment" />
+      </div>
+    </div>
+  </section>
+
+  <section class="product-section">
+    <h2>Most Popular Products</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="images/homepopular1.avif" alt="Tennis Bat">
+        <h3>Tennis Bat</h3>
+        <div class="price-rating">
+        <p class="price">Rs. 1200</p>
+        <p class="rating">4.8 <span>⭐</span></p>
+        </div>
+        <div class="buttons">
+          <button class="wishlist">♡ Wishlist</button>
+          <button class="add-to-cart">🛒 Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/homepopular2.avif" alt="Men's Running T-Shirts">
+        <h3>Men’s Running T-Shirts</h3>
+        <div class="price-rating">
+        <p class="price">Rs. 680</p>
+        <p class="rating">4.8 <span>⭐</span></p>
+        </div>
+        <div class="buttons">
+          <button class="wishlist">♡ Wishlist</button>
+          <button class="add-to-cart">🛒 Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/homepopular3.avif" alt="Running Shoe">
+        <h3>Running Shoe</h3>
+        <div class="price-rating">
+        <p class="price">Rs. 2200</p>
+        <p class="rating">4.8 <span>⭐</span></p>
+        </div>
+        <div class="buttons">
+          <button class="wishlist">♡ Wishlist</button>
+          <button class="add-to-cart">🛒 Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+
+   <section class="testimonial-section">
+    <h1>What Our Happy Customers Say</h1>
+    <div class="testimonial-grid">
+      
+      
+      <div class="testimonial-card">
+        <p>❝ Good Prices. Great turn around time. Excellent quality. Will definitely use this company again!</p>
+        <div class="testimonial-footer">
+          <span><strong>Clara</strong> - - - - -</span>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdzgNX4gE-m_LfEkWdKS7joVoL7dF9PCDLqQ&s" alt="Clara" />
+        </div>
+      </div>
+
+     
+<div class="testimonial-card right">
+  <p>❝ Very helpful, and delivery is very quick, will use again</p>
+  <div class="testimonial-footer-right">
+    <img src="https://vanaragni.in/wp-content/uploads/2023/11/shree-ram-tshirt-black-boy-scaled.webp" alt="Ram" />
+    <span>- - - - - <strong>Ram</strong></span>
+  </div>
+</div>
+
+     
+      <div class="testimonial-card">
+        <p>❝ Really great service as always from SportiQ. Good quality product and embellishment and a really competitive price. Thank You</p>
+        <div class="testimonial-footer">
+          <span><strong>David</strong> - - - - -</span>
+          <img src="https://media.themoviedb.org/t/p/w235_and_h235_face/9MOY95jds58WtvEwUTYZgXlTVr0.jpg" alt="David" />
+        </div>
+      </div>
+
+    
+<div class="testimonial-card right">
+  <p>❝ SportiQ...my number ONE go to company for everything football related.</p>
+  <div class="testimonial-footer-right">
+    <img src="https://www.anei.in/storage/app/public/AneiMembers//n4vlogPpn7CoSFAU2CAZVDRVBKCaYNyxEO3gO4M3.jpg" alt="Vincy" />
+    <span>- - - - - <strong>Vincy</strong></span>
+  </div>
+</div>
+    </div>
+    
+  </section>
+
+   <div class="progress-indicator">
+    <div class="dot active"></div>
+    <div class="dot inactive"></div>
+    <div class="dot inactive"></div>
+  </div>
+
+
+     <div class="faq-container">
+    <h1>Frequently Asked Questions</h1>
+
+    <!-- ✅ First Question with Toggle -->
+    <div class="faq-item" id="faq-first">
+      <div class="faq-question-text">Are the Products under Warranty?</div>
+      <div class="faq-answer-text">Yes, all of our products come with the standard manufacturer’s warranty.</div>
+      <span class="faq-icon">+</span>
+    </div>
+
+    <!-- ❌ Static Questions -->
+    <div class="faq-item faq-static">
+      <div class="faq-question-text">What should I do if my order does not arrive?</div>
+      <span class="faq-icon">+</span>
+    </div>
+
+    <div class="faq-item faq-static">
+      <div class="faq-question-text">Do you deliver outside India?</div>
+      <span class="faq-icon">+</span>
+    </div>
+
+    <div class="faq-item faq-static">
+      <div class="faq-question-text">Is it necessary to make my Account to order a product?</div>
+      <span class="faq-icon">+</span>
+    </div>
+
+    <div class="faq-item faq-static">
+      <div class="faq-question-text">How can I check the delivery status of my order?</div>
+      <span class="faq-icon">+</span>
+    </div>
+  </div>
+
+
+
+   <h2>Our Partners</h2>
+
+   <div class="grid-container">
+    <div class="partner-logo zones">
+      <img src="images/zones.png" alt="Zones Logo">
+    </div>
+    <div class="partner-logo rapid">
+      <img src="images/rapidrun.png" alt="Rapid Run Logo">
+    </div>
+    <div class="partner-logo propulse">
+      <img src="images/propulse.png" alt="Propulse Logo">
+    </div>
+    <div class="partner-logo swift">
+      <img src="images/swiftpeak.png" alt="Swift Peak Logo">
+    </div>
+    <div class="partner-logo blaze">
+      <img src="images/blaze.png" alt="Blaze Logo">
+    </div>
+  </div>
+
+
+
+    <div class="ribbon-container">
+    <h1 >Features</h1>
+
+    <!-- First Ribbon - Left -->
+    <div class="ribbon align-left">
+      <div class="ribbon-content">
+        <h2>Large Selection of Sports Goods</h2>
+        <p>Explore a wide range of athletic equipment</p>
+      </div>
+    </div>
+
+    <!-- Second Ribbon - Right (with icon) -->
+    <div class="ribbon icon align-right">
+      <img src="images/creditcard.png" alt="Credit Card Icon">
+      <div class="ribbon-content">
+        <h2>Credit card payment in application</h2>
+        <p>Convenient and Secure online Transactions</p>
+      </div>
+    </div>
+
+    <!-- Third Ribbon - Left -->
+    <div class="ribbon align-left">
+      <div class="ribbon-content">
+        <h2>24/7 Support from our partners</h2>
+        <p>Count on our reliable assistance available around the clock</p>
+      </div>
+    </div>
+
+    <!-- Fourth Ribbon - Right -->
+    <div class="ribbon align-right">
+      <div class="ribbon-content">
+        <h2>Fast and affordable our delivery</h2>
+        <p>Swift and reliable shipping at competitive rates</p>
+      </div>
+    </div>
+  </div>
+
+   <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-column logo">
+        <img src="images/footerlogo.png" alt="SportiQ Logo"/>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms&cond.html">Terms & Conditions</a></li>
+          <li><a href="track.html">Track My Order</a></li>
+          <li><a href="#">Manage Account</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Links</h3>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="swimming.html">Swimming</a></li>
+          <li><a href="running.html">Running</a></li>
+          <li><a href="cricket.html">Cricket</a></li>
+          <li><a href="tennis.html">Tennis</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h3>Contact</h3>
+        <p><i class="fas fa-phone"></i> 9087654321</p>
+        <p><i class="fas fa-envelope"></i> hi@sportiq.com</p>
+
+        <h3>Follow us</h3>
+        <div class="social-icons">
+         
+  <img src="https://freepnglogo.com/images/all_img/facebook-logo.png" alt="Facebook" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhpMM3gcKVAksxAtvgRqixbKLDFJa1YvALfg&s" alt="Twitter" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK5zQ42vVBoRGGYD7A6pKnIIRAT_G-cFVZbA&s" alt="Instagram" />
+        </div>
+      </div>
+    </div>
+
+      <div class="footer-bottom">
+      <p>Copyrights © 2014 SportiQ. all rights reserved.</p>
+    </div>
+  </footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

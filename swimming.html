@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swimming</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    
+ <nav>
+    <div class="navbar">
+      <div class="logo">
+        <img src="images/logo.png" alt="SportiQ Logo">
+      </div>
+    
+       <div class="nav-right">
+        <ul class="nav-links">
+          <li><a class="active" href="home.html">Home</a></li>
+          <li class="dropdown">
+  <a href="#">Shop</a>
+  <ul class="dropdown-menu">
+    <li><a href="swimming.html">Swimming</a></li>
+    <li><a href="running.html">Running</a></li>
+    <li><a href="cricket.html">Cricket</a></li>
+    <li><a href="tennis.html">Tennis</a></li>
+  </ul>
+</li>
+          <li><a href="about.html" >About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+     <button type="button" class="login-btn" onclick="login()">Login</button>
+           <a href="/user.html"   style="text-decoration: none;">
+  <i class="fas fa-user icon"></i>
+</a>
+
+<a href="/cart.html"   style="text-decoration: none;">
+        <i class="fas fa-shopping-cart icon"></i>
+</a>
+      </div>
+    </div>
+      </nav>  
+
+
+       <div class="swim-container">
+    <a href="swimming.html" class="sbutton active">Swimming</a>
+    <a href="running.html" class="sbutton">Running</a>
+    <a href="cricket.html" class="sbutton">Cricket</a>
+    <a href="tennis.html" class="sbutton">Tennis</a>
+  </div>
+
+<div class="filter-wrapper">
+  <button id="filterToggle" class="filter-btn">
+    Add Filter <i class="fa-solid fa-sliders"></i>
+  </button>
+</div>
+   
+<div id="filterMenu" class="filter-menu">
+  <strong>By Gender</strong><br>
+  <label>
+    <input type="checkbox">
+    <span class="custom-checkbox"></span>
+    Men
+  </label>
+  <label>
+    <input type="checkbox">
+    <span class="custom-checkbox"></span>
+    Women
+  </label>
+  <label>
+    <input type="checkbox">
+    <span class="custom-checkbox"></span>
+    Kids
+  </label>
+  <br>
+  <strong>By Brand</strong><br>
+  <label>
+    <input type="checkbox">
+    <span class="custom-checkbox"></span>
+    Cosco
+  </label>
+  <label>
+    <input type="checkbox">
+    <span class="custom-checkbox"></span>
+    Maxsports
+  </label>
+  <label>
+    <input type="checkbox">
+    <span class="custom-checkbox"></span>
+    Apex
+  </label>
+  <label>
+    <input type="checkbox">
+    <span class="custom-checkbox"></span>
+    Adidas
+  </label>
+  <label>
+    <input type="checkbox">
+    <span class="custom-checkbox"></span>
+    Reebok
+  </label>
+  <label>
+    <input type="checkbox">
+    <span class="custom-checkbox"></span>
+    Zones
+  </label>
+</div>
+  </div>
+
+ <div class="swim-containers">
+
+    <!-- 1 -->
+    <div class="scard">
+      <img src="images/gogles.jpg" alt="Swimming Goggles with UV Pro">
+      <h3>Swimming Goggles with UV Pro</h3>
+      <div class="price">Rs. 1200</div>
+      <div class="rating">4.8⭐</div>
+      <div class="sbuttons">
+        <button class="wishlist">♡ Wishlist</button>
+        <button class="add-cart">🛒 Add to Cart</button>
+      </div>
+    </div>
+    
+
+    <!-- 2 -->
+    <div class="scard">
+      <img src="images/swimcap.jpg" alt="Swimming Cap">
+      <h3>Swimming Cap</h3>
+      <div class="price">Rs. 350</div>
+      <div class="rating">4.8⭐</div>
+      <div class="sbuttons">
+        <button class="wishlist">♡ Wishlist</button>
+        <button class="add-cart">🛒 Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="scard">
+      <img src="images/kickboard.avif" alt="Swimming Kickboard">
+      <h3>Swimming Kickboard</h3>
+      <div class="price">Rs. 680</div>
+      <div class="rating">4.8⭐</div>
+      <div class="sbuttons">
+        <button class="wishlist">♡ Wishlist</button>
+        <button class="add-cart">🛒 Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="scard">
+      <img src="images/armbelt1.avif" alt="Kids Swimming Arm Belts">
+      <h3>Kids Swimming Arm Belts</h3>
+      <div class="price">Rs. 1100</div>
+      <div class="rating">4.8⭐</div>
+      <div class="sbuttons">
+        <button class="wishlist">♡ Wishlist</button>
+        <button class="add-cart">🛒 Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="scard">
+      <img src="images/swimtowel.jpg" alt="Swimming Towel">
+      <h3>Swimming Towel</h3>
+      <div class="price">Rs. 500</div>
+      <div class="rating">4.8⭐</div>
+      <div class="sbuttons">
+        <button class="wishlist">♡ Wishlist</button>
+        <button class="add-cart">🛒 Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="scard">
+      <img src="images/armband.avif" alt="Swimming Kids Armbands">
+      <h3>Swimming Kids Armbands</h3>
+      <div class="price">Rs. 580</div>
+      <div class="rating">4.8⭐</div>
+      <div class="sbuttons">
+        <button class="wishlist">♡ Wishlist</button>
+        <button class="add-cart">🛒 Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="scard">
+      <img src="images/gogles1.jpg" alt="Swimming Goggles">
+      <h3>Swimming Goggles</h3>
+      <div class="price">Rs. 1060</div>
+      <div class="rating">4.8⭐</div>
+      <div class="sbuttons">
+        <button class="wishlist">♡ Wishlist</button>
+        <button class="add-cart">🛒 Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="scard">
+      <img src="images/swimsuit.jpg" alt="Kids Swimsuit">
+      <h3>Kids Swimsuit</h3>
+      <div class="price">Rs. 650</div>
+      <div class="rating">4.8⭐</div>
+      <div class="sbuttons">
+        <button class="wishlist">♡ Wishlist</button>
+        <button class="add-cart">🛒 Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="scard">
+      <img src="images/kidscap.avif" alt="Kids Swimming Cap Silicone">
+      <h3>Kids Swimming Cap Silicone</h3>
+      <div class="price">Rs. 580</div>
+      <div class="rating">4.8⭐</div>
+      <div class="sbuttons">
+        <button class="wishlist">♡ Wishlist</button>
+        <button class="add-cart">🛒 Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="show-more-btn">
+    Show More <i class="fas fa-chevron-down"></i>
+  </button>
+
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-column logo">
+        <img src="images/footerlogo.png" alt="SportiQ Logo"/>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms&cond.html">Terms & Conditions</a></li>
+          <li><a href="track.html">Track My Order</a></li>
+          <li><a href="#">Manage Account</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Links</h3>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="swimming.html">Swimming</a></li>
+          <li><a href="running.html">Running</a></li>
+          <li><a href="cricket.html">Cricket</a></li>
+          <li><a href="tennis.html">Tennis</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact">
+        <h3>Contact</h3>
+        <p><i class="fas fa-phone"></i> 9087654321</p>
+        <p><i class="fas fa-envelope"></i> hi@sportiq.com</p>
+
+        <h3>Follow us</h3>
+        <div class="social-icons">
+         
+  <img src="https://freepnglogo.com/images/all_img/facebook-logo.png" alt="Facebook" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhpMM3gcKVAksxAtvgRqixbKLDFJa1YvALfg&s" alt="Twitter" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK5zQ42vVBoRGGYD7A6pKnIIRAT_G-cFVZbA&s" alt="Instagram" />
+        </div>
+      </div>
+    </div>
+
+      <div class="footer-bottom">
+      <p>Copyrights © 2014 SportiQ. all rights reserved.</p>
+    </div>
+  </footer>
+
+<script>
+
+document.addEventListener('DOMContentLoaded', function () {
+    const toggleBtn = document.getElementById('filterToggle');
+    const filterMenu = document.getElementById('filterMenu');
+
+   
+    filterMenu.style.display = 'none';
+
+    toggleBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      const isVisible = filterMenu.style.display === 'block';
+      filterMenu.style.display = isVisible ? 'none' : 'block';
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!filterMenu.contains(e.target) && !toggleBtn.contains(e.target)) {
+        filterMenu.style.display = 'none';
+      }
+    });
+  });
+
+
+</script>
+</body>
+</html>
